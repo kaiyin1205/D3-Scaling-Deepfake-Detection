@@ -6,11 +6,12 @@
 <div align="justify">
 Official implementation of "​D³: Scaling Up Deepfake Detection by Learning from Discrepancy" (CVPR 2025). This work reveals two challenges when scaling up generators in the training set and proposes a dual-branch framework to improve generalization in multi-generator deepfake detection by leveraging discrepancy signals from distorted images.
 </div>
+<br> ``
 
 <div style="text-align:center;">
   <img src="Figs/framework.png" alt="D³ Framework" style="width:90%;">
 </div>
-<br> ``
+
 
 ## Abstract
 
