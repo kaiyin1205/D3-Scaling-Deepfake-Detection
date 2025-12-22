@@ -19,9 +19,9 @@ The boom of **Generative AI** brings significant opportunities, along with incre
 
 This work takes a step toward a **universal deepfake detection system** with enhanced generalization and robustness. We begin by scaling up the traditional deepfake detection setup from **single-generator training** to **multi-generator training**, during which we identify two critical challenges in prior methodological designs and observe a divergence in detector performance.
 
-> Specifically, we show that existing methods designed for training on a single generator either  
-> - struggle to learn comprehensive artifacts when multiple generators are involved, or  
-> - sacrifice fitting ability on seen generators (*In-Domain*, ID performance) to improve generalization on unseen generators (*Out-Of-Domain*, OOD performance).
+Specifically, we show that existing methods designed for training on a single generator either  
+- struggle to learn comprehensive artifacts when multiple generators are involved, or  
+- sacrifice fitting ability on seen generators (*In-Domain*, ID performance) to improve generalization on unseen generators (*Out-Of-Domain*, OOD performance).
 
 As a result, detector performance increasingly diverges as the number of training generators grows.
 
