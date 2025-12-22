@@ -13,11 +13,22 @@ Official implementation of "​D³: Scaling Up Deepfake Detection by Learning fr
 </div>
 
 
-## Abstract
+### Abstract
 
-<div align="justify">
-The boom of Generative AI brings opportunities entangled with risks and concerns. Existing literature emphasizes the generalization capability of deepfake detection on unseen generators, significantly promoting the detector's ability to identify more universal artifacts. This work seeks a step toward a universal deepfake detection system with better generalization and robustness. We do so by first scaling up the existing detection task setup from the one-generator to multiple-generators in training, during which we disclose two challenges presented in prior methodological designs and demonstrate the divergence of detectors' performance. Specifically, we reveal that the current methods tailored for training on one specific generator either struggle to learn comprehensive artifacts from multiple generators or sacrifice their fitting ability for seen generators (i.e., *In-Domain* (ID) performance) to exchange the generalization for unseen generators (i.e., *Out-Of-Domain* (OOD) performance). Therefore, detectors' performance gradually diverges during the scaling up of generators. To tackle the above challenges, we propose our ​**Discrepancy Deepfake Detector (D³)** framework, whose core idea is to deconstruct the universal artifacts from multiple generators by introducing a parallel network branch that takes a distorted image feature as an extra discrepancy signal and supplement its original counterpart. Extensive scaled-up experiments demonstrate the effectiveness of ​**D³**, achieving a 5.3% accuracy improvement in the OOD testing compared to the current SOTA methods while maintaining the ID performance.
-</div>
+The boom of **Generative AI** brings significant opportunities, along with increasing risks and concerns. Existing literature has emphasized improving the generalization capability of deepfake detectors on *unseen generators*, thereby enabling the detection of more universal artifacts.
+
+This work takes a step toward a **universal deepfake detection system** with enhanced generalization and robustness. We begin by scaling up the traditional deepfake detection setup from **single-generator training** to **multi-generator training**, during which we identify two critical challenges in prior methodological designs and observe a divergence in detector performance.
+
+Specifically, we show that existing methods designed for training on a single generator either  
+- struggle to learn comprehensive artifacts when multiple generators are involved, or  
+- sacrifice fitting ability on seen generators (*In-Domain*, ID performance) to improve generalization on unseen generators (*Out-Of-Domain*, OOD performance).
+
+As a result, detector performance increasingly diverges as the number of training generators grows.
+
+To address these challenges, we propose the **Discrepancy Deepfake Detector (D³)** framework. The core idea of D³ is to decompose universal artifacts across multiple generators by introducing a **parallel network branch** that processes distorted image features as an additional *discrepancy signal*, complementing the original feature representation.
+
+Extensive large-scale experiments demonstrate the effectiveness of **D³**, achieving a **5.3% improvement in OOD accuracy** over current state-of-the-art methods, while maintaining strong ID performance.
+
 
 
 ## Scaling-up Process
